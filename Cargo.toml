@@ -1,0 +1,7 @@
+[package]
+name = "FunctionalProgramming"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+fp-core = "0.1.9"
